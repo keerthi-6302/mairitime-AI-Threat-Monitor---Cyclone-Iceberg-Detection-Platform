@@ -1,0 +1,16 @@
+# Large datasets
+patent/data/
+data/
+*.csv
+train.json
+test.json
+
+# Large PDFs
+*.pdf
+
+# Junk / temporary files
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+~$*

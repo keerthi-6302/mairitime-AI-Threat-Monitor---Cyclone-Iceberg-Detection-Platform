@@ -1,0 +1,2 @@
+# Mairitime-AI-Threat-Monitor---Cyclone-Iceberg-Detection-Platform
+The maritime industry uses AI, ML, IoT, GPS, GIS, AIS, blockchain and satellite communication to improve marine transport, navigation and safety. These technologies support route optimization, vessel tracking, weather forecasting, risk assessment and efficient ship operations, while promoting sustainable ocean management at sea globally.
